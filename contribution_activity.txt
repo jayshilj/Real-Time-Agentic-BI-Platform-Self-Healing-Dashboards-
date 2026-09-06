@@ -702,3 +702,4 @@ Commit for 2026-09-06 10:40:45: test(api): stress-test POST /api/v1/dashboards/r
 Commit for 2026-09-06 13:19:57: test(stress): validate silver staging schema drift remediation and GX gate
 Commit for 2026-09-06 13:20:43: test(escalation): verify PBI gateway loss skips dbt and escalates to human
 Commit for 2026-09-06 13:55:21: test(escalation): verify Snowflake suspended warehouse triggers manual alert
+Commit for 2026-09-06 14:07:47: test(stress): verify null join key violation self-healing on fct_orders
