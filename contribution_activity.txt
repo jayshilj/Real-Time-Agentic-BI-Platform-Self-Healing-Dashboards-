@@ -700,3 +700,4 @@ Commit for 2026-09-02 20:29:46: test(escalation): verify PBI gateway loss skips 
 Commit for 2026-09-02 23:49:16: test(stress): validate dataset refresh timeout recovery on fct_revenue
 Commit for 2026-09-06 10:40:45: test(api): stress-test POST /api/v1/dashboards/run and GET status polling
 Commit for 2026-09-06 13:19:57: test(stress): validate silver staging schema drift remediation and GX gate
+Commit for 2026-09-06 13:20:43: test(escalation): verify PBI gateway loss skips dbt and escalates to human
