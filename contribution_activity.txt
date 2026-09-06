@@ -705,3 +705,4 @@ Commit for 2026-09-06 13:55:21: test(escalation): verify Snowflake suspended war
 Commit for 2026-09-06 14:07:47: test(stress): verify null join key violation self-healing on fct_orders
 Commit for 2026-09-06 14:26:32: test(stress): verify null join key violation self-healing on fct_orders
 Commit for 2026-09-06 15:06:23: test(unit): expand edge-case assertions across LangGraph agent state transitions
+Commit for 2026-09-06 17:45:30: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
