@@ -704,3 +704,4 @@ Commit for 2026-09-06 13:20:43: test(escalation): verify PBI gateway loss skips 
 Commit for 2026-09-06 13:55:21: test(escalation): verify Snowflake suspended warehouse triggers manual alert
 Commit for 2026-09-06 14:07:47: test(stress): verify null join key violation self-healing on fct_orders
 Commit for 2026-09-06 14:26:32: test(stress): verify null join key violation self-healing on fct_orders
+Commit for 2026-09-06 15:06:23: test(unit): expand edge-case assertions across LangGraph agent state transitions
