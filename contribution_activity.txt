@@ -708,3 +708,4 @@ Commit for 2026-09-06 15:06:23: test(unit): expand edge-case assertions across L
 Commit for 2026-09-06 17:45:30: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
 Commit for 2026-09-06 17:46:07: test(stress): test upstream staging dependency rebuild on fct_supply_chain
 Commit for 2026-09-06 21:54:53: test(unit): expand edge-case assertions across LangGraph agent state transitions
+Commit for 2026-09-06 23:12:09: test(stress): check row-level security zero-row partition rebuild
