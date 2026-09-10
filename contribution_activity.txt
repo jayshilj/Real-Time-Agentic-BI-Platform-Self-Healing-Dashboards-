@@ -713,3 +713,4 @@ Commit for 2026-09-06 23:35:53: test(escalation): verify PBI gateway loss skips 
 Commit for 2026-09-06 23:37:59: test(stress): validate silver staging schema drift remediation and GX gate
 Commit for 2026-09-06 23:55:00: test(escalation): verify PBI gateway loss skips dbt and escalates to human
 Commit for 2026-09-10 09:08:40: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
+Commit for 2026-09-10 12:42:54: test(stress): validate dataset refresh timeout recovery on fct_revenue
