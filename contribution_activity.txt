@@ -716,3 +716,4 @@ Commit for 2026-09-10 09:08:40: test(escalation): verify dbt constraint failure 
 Commit for 2026-09-10 12:42:54: test(stress): validate dataset refresh timeout recovery on fct_revenue
 Commit for 2026-09-10 13:00:44: test(stress): verify null join key violation self-healing on fct_orders
 Commit for 2026-09-10 14:36:58: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
+Commit for 2026-09-10 15:09:06: test(unit): expand edge-case assertions across LangGraph agent state transitions
