@@ -725,3 +725,4 @@ Commit for 2026-09-10 20:14:56: test(escalation): verify DAX memory ceiling esca
 Commit for 2026-09-10 22:17:58: test(stress): test upstream staging dependency rebuild on fct_supply_chain
 Commit for 2026-09-10 23:24:44: test(escalation): verify PBI gateway loss skips dbt and escalates to human
 Commit for 2026-09-15 11:47:04: test(unit): verify Great Expectations JSON audit trail schema and non-NaN output
+Commit for 2026-09-15 12:25:42: test(stress): validate dataset refresh timeout recovery on fct_revenue
