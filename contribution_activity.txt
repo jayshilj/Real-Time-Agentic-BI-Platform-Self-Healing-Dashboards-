@@ -729,3 +729,4 @@ Commit for 2026-09-15 12:25:42: test(stress): validate dataset refresh timeout r
 Commit for 2026-09-15 16:26:43: test(stress): validate dataset refresh timeout recovery on fct_revenue
 Commit for 2026-09-15 16:44:47: test(unit): verify Great Expectations JSON audit trail schema and non-NaN output
 Commit for 2026-09-15 17:14:02: test(stress): test upstream staging dependency rebuild on fct_supply_chain
+Commit for 2026-09-15 19:19:18: test(unit): expand edge-case assertions across LangGraph agent state transitions
