@@ -731,3 +731,4 @@ Commit for 2026-09-15 16:44:47: test(unit): verify Great Expectations JSON audit
 Commit for 2026-09-15 17:14:02: test(stress): test upstream staging dependency rebuild on fct_supply_chain
 Commit for 2026-09-15 19:19:18: test(unit): expand edge-case assertions across LangGraph agent state transitions
 Commit for 2026-09-15 21:04:19: test(escalation): verify Snowflake suspended warehouse triggers manual alert
+Commit for 2026-09-15 22:50:24: test(stress): verify null join key violation self-healing on fct_orders
