@@ -736,3 +736,4 @@ Commit for 2026-09-15 23:47:52: test(escalation): verify DAX memory ceiling esca
 Commit for 2026-09-20 10:24:52: test(stress): validate silver staging schema drift remediation and GX gate
 Commit for 2026-09-20 10:37:26: test(unit): expand edge-case assertions across LangGraph agent state transitions
 Commit for 2026-09-20 12:00:53: test(escalation): verify Snowflake suspended warehouse triggers manual alert
+Commit for 2026-09-20 14:06:40: test(stress): verify null join key violation self-healing on fct_orders
