@@ -738,3 +738,4 @@ Commit for 2026-09-20 10:37:26: test(unit): expand edge-case assertions across L
 Commit for 2026-09-20 12:00:53: test(escalation): verify Snowflake suspended warehouse triggers manual alert
 Commit for 2026-09-20 14:06:40: test(stress): verify null join key violation self-healing on fct_orders
 Commit for 2026-09-20 20:14:21: test(escalation): verify DAX memory ceiling escalation via notify agent
+Commit for 2026-09-20 20:41:04: test(unit): verify Great Expectations JSON audit trail schema and non-NaN output
