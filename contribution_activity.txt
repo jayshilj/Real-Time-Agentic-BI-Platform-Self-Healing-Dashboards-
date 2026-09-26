@@ -742,3 +742,4 @@ Commit for 2026-09-20 20:41:04: test(unit): verify Great Expectations JSON audit
 Commit for 2026-09-20 20:49:23: test(unit): expand edge-case assertions across LangGraph agent state transitions
 Commit for 2026-09-20 22:06:18: test(stress): check row-level security zero-row partition rebuild
 Commit for 2026-09-26 13:11:40: test(stress): validate dataset refresh timeout recovery on fct_revenue
+Commit for 2026-09-26 13:36:37: test(stress): test upstream staging dependency rebuild on fct_supply_chain
