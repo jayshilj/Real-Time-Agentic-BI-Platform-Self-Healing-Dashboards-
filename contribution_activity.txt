@@ -746,3 +746,4 @@ Commit for 2026-09-26 13:36:37: test(stress): test upstream staging dependency r
 Commit for 2026-09-26 14:05:51: test(escalation): verify Snowflake suspended warehouse triggers manual alert
 Commit for 2026-09-26 14:26:19: test(stress): test upstream staging dependency rebuild on fct_supply_chain
 Commit for 2026-09-26 17:28:46: test(escalation): verify PBI gateway loss skips dbt and escalates to human
+Commit for 2026-09-26 21:44:28: test(stress): validate dataset refresh timeout recovery on fct_revenue
