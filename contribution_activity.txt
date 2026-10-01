@@ -754,3 +754,4 @@ Commit for 2026-10-01 09:33:25: test(stress): check row-level security zero-row 
 Commit for 2026-10-01 10:05:22: test(stress): check row-level security zero-row partition rebuild
 Commit for 2026-10-01 13:07:42: test(stress): validate silver staging schema drift remediation and GX gate
 Commit for 2026-10-01 18:26:36: test(stress): test upstream staging dependency rebuild on fct_supply_chain
+Commit for 2026-10-01 18:28:00: test(escalation): verify PBI gateway loss skips dbt and escalates to human
