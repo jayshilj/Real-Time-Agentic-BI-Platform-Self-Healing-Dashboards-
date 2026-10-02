@@ -760,3 +760,4 @@ Commit for 2026-10-01 21:08:31: test(escalation): verify DAX memory ceiling esca
 Commit for 2026-10-01 22:32:37: test(stress): validate dataset refresh timeout recovery on fct_revenue
 Commit for 2026-10-01 23:01:59: test(unit): expand edge-case assertions across LangGraph agent state transitions
 Commit for 2026-10-01 23:11:02: test(escalation): verify DAX memory ceiling escalation via notify agent
+Commit for 2026-10-01 23:58:55: test(escalation): verify Snowflake suspended warehouse triggers manual alert
