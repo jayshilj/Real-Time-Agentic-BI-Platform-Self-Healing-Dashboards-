@@ -765,3 +765,4 @@ Commit for 2026-10-07 12:33:21: test(stress): validate silver staging schema dri
 Commit for 2026-10-07 12:58:19: test(stress): check row-level security zero-row partition rebuild
 Commit for 2026-10-07 13:05:21: test(escalation): verify PBI gateway loss skips dbt and escalates to human
 Commit for 2026-10-07 14:56:11: test(escalation): verify DAX memory ceiling escalation via notify agent
+Commit for 2026-10-07 16:14:22: test(stress): validate silver staging schema drift remediation and GX gate
