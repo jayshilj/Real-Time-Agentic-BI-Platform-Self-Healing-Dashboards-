@@ -767,3 +767,4 @@ Commit for 2026-10-07 13:05:21: test(escalation): verify PBI gateway loss skips 
 Commit for 2026-10-07 14:56:11: test(escalation): verify DAX memory ceiling escalation via notify agent
 Commit for 2026-10-07 16:14:22: test(stress): validate silver staging schema drift remediation and GX gate
 Commit for 2026-10-07 16:27:37: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
+Commit for 2026-10-07 18:34:11: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
