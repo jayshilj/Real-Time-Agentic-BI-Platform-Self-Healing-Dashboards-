@@ -770,3 +770,4 @@ Commit for 2026-10-07 16:27:37: test(escalation): verify dbt constraint failure 
 Commit for 2026-10-07 18:34:11: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
 Commit for 2026-10-07 19:06:54: test(stress): check row-level security zero-row partition rebuild
 Commit for 2026-10-07 21:36:47: test(unit): expand edge-case assertions across LangGraph agent state transitions
+Commit for 2026-10-07 21:54:02: test(api): stress-test POST /api/v1/dashboards/run and GET status polling
