@@ -775,3 +775,4 @@ Commit for 2026-10-12 10:09:37: test(stress): check row-level security zero-row 
 Commit for 2026-10-12 13:02:55: test(stress): validate silver staging schema drift remediation and GX gate
 Commit for 2026-10-12 13:35:33: test(stress): validate dataset refresh timeout recovery on fct_revenue
 Commit for 2026-10-12 13:51:34: test(stress): check row-level security zero-row partition rebuild
+Commit for 2026-10-12 15:29:49: test(stress): test upstream staging dependency rebuild on fct_supply_chain
