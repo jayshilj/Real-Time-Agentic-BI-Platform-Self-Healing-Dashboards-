@@ -778,3 +778,4 @@ Commit for 2026-10-12 13:51:34: test(stress): check row-level security zero-row 
 Commit for 2026-10-12 15:29:49: test(stress): test upstream staging dependency rebuild on fct_supply_chain
 Commit for 2026-10-12 15:35:12: test(unit): expand edge-case assertions across LangGraph agent state transitions
 Commit for 2026-10-12 16:25:16: test(api): stress-test POST /api/v1/dashboards/run and GET status polling
+Commit for 2026-10-12 16:58:09: test(stress): validate silver staging schema drift remediation and GX gate
