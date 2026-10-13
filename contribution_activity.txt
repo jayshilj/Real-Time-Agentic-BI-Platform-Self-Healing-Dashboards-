@@ -780,3 +780,4 @@ Commit for 2026-10-12 15:35:12: test(unit): expand edge-case assertions across L
 Commit for 2026-10-12 16:25:16: test(api): stress-test POST /api/v1/dashboards/run and GET status polling
 Commit for 2026-10-12 16:58:09: test(stress): validate silver staging schema drift remediation and GX gate
 Commit for 2026-10-12 19:53:43: test(escalation): verify DAX memory ceiling escalation via notify agent
+Commit for 2026-10-12 21:46:14: test(stress): verify null join key violation self-healing on fct_orders
