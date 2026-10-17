@@ -785,3 +785,4 @@ Commit for 2026-10-16 10:28:35: test(api): stress-test POST /api/v1/dashboards/r
 Commit for 2026-10-16 14:31:28: test(stress): test upstream staging dependency rebuild on fct_supply_chain
 Commit for 2026-10-16 15:32:09: test(stress): verify null join key violation self-healing on fct_orders
 Commit for 2026-10-16 21:11:18: test(unit): verify Great Expectations JSON audit trail schema and non-NaN output
+Commit for 2026-10-16 21:30:33: test(api): stress-test POST /api/v1/dashboards/run and GET status polling
