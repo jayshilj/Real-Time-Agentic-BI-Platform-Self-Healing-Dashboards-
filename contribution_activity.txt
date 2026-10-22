@@ -787,3 +787,4 @@ Commit for 2026-10-16 15:32:09: test(stress): verify null join key violation sel
 Commit for 2026-10-16 21:11:18: test(unit): verify Great Expectations JSON audit trail schema and non-NaN output
 Commit for 2026-10-16 21:30:33: test(api): stress-test POST /api/v1/dashboards/run and GET status polling
 Commit for 2026-10-16 21:37:45: test(stress): validate dataset refresh timeout recovery on fct_revenue
+Commit for 2026-10-22 09:37:20: test(unit): verify Great Expectations JSON audit trail schema and non-NaN output
