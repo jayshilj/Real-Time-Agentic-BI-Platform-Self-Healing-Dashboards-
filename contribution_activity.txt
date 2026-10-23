@@ -796,3 +796,4 @@ Commit for 2026-10-22 16:14:39: test(escalation): verify dbt constraint failure 
 Commit for 2026-10-22 16:15:43: test(escalation): verify PBI gateway loss skips dbt and escalates to human
 Commit for 2026-10-22 19:29:26: test(escalation): verify Snowflake suspended warehouse triggers manual alert
 Commit for 2026-10-22 20:15:08: test(escalation): verify Snowflake suspended warehouse triggers manual alert
+Commit for 2026-10-22 20:40:03: test(stress): validate silver staging schema drift remediation and GX gate
