@@ -794,3 +794,4 @@ Commit for 2026-10-22 14:39:16: test(unit): expand edge-case assertions across L
 Commit for 2026-10-22 16:11:39: test(api): stress-test POST /api/v1/dashboards/run and GET status polling
 Commit for 2026-10-22 16:14:39: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
 Commit for 2026-10-22 16:15:43: test(escalation): verify PBI gateway loss skips dbt and escalates to human
+Commit for 2026-10-22 19:29:26: test(escalation): verify Snowflake suspended warehouse triggers manual alert
