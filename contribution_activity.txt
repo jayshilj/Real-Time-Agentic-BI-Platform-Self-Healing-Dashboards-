@@ -800,3 +800,4 @@ Commit for 2026-10-22 20:40:03: test(stress): validate silver staging schema dri
 Commit for 2026-10-22 21:15:02: test(escalation): verify PBI gateway loss skips dbt and escalates to human
 Commit for 2026-10-22 22:58:06: test(stress): validate silver staging schema drift remediation and GX gate
 Commit for 2026-10-26 09:49:04: test(stress): test upstream staging dependency rebuild on fct_supply_chain
+Commit for 2026-10-26 10:54:00: test(api): stress-test POST /api/v1/dashboards/run and GET status polling
