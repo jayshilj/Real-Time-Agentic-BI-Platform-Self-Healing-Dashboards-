@@ -810,3 +810,4 @@ Commit for 2026-10-26 17:53:03: test(api): stress-test POST /api/v1/dashboards/r
 Commit for 2026-10-26 18:56:05: test(escalation): verify Snowflake suspended warehouse triggers manual alert
 Commit for 2026-10-26 20:40:53: test(stress): validate dataset refresh timeout recovery on fct_revenue
 Commit for 2026-10-26 21:51:43: test(stress): check row-level security zero-row partition rebuild
+Commit for 2026-10-26 23:56:41: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
