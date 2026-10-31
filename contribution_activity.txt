@@ -814,3 +814,4 @@ Commit for 2026-10-26 23:56:41: test(escalation): verify dbt constraint failure 
 Commit for 2026-10-31 09:14:26: test(stress): test upstream staging dependency rebuild on fct_supply_chain
 Commit for 2026-10-31 09:22:11: test(api): stress-test POST /api/v1/dashboards/run and GET status polling
 Commit for 2026-10-31 09:55:43: test(stress): test upstream staging dependency rebuild on fct_supply_chain
+Commit for 2026-10-31 10:02:52: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
