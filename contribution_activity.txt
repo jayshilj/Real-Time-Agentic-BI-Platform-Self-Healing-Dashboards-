@@ -819,3 +819,4 @@ Commit for 2026-10-31 12:18:51: test(escalation): verify DAX memory ceiling esca
 Commit for 2026-10-31 13:48:58: test(stress): verify null join key violation self-healing on fct_orders
 Commit for 2026-10-31 14:56:49: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
 Commit for 2026-10-31 18:33:53: test(stress): verify null join key violation self-healing on fct_orders
+Commit for 2026-10-31 20:45:04: test(stress): check row-level security zero-row partition rebuild
