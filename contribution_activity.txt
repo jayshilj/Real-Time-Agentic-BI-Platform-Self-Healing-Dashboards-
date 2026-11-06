@@ -827,3 +827,4 @@ Commit for 2026-11-06 13:20:31: test(escalation): verify PBI gateway loss skips 
 Commit for 2026-11-06 13:27:34: test(escalation): verify Snowflake suspended warehouse triggers manual alert
 Commit for 2026-11-06 13:30:09: test(stress): test upstream staging dependency rebuild on fct_supply_chain
 Commit for 2026-11-06 15:24:56: test(escalation): verify DAX memory ceiling escalation via notify agent
+Commit for 2026-11-06 17:26:57: test(stress): verify null join key violation self-healing on fct_orders
