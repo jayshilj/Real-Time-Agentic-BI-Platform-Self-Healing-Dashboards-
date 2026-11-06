@@ -822,3 +822,4 @@ Commit for 2026-10-31 18:33:53: test(stress): verify null join key violation sel
 Commit for 2026-10-31 20:45:04: test(stress): check row-level security zero-row partition rebuild
 Commit for 2026-10-31 22:11:55: test(stress): validate dataset refresh timeout recovery on fct_revenue
 Commit for 2026-10-31 22:20:53: test(unit): expand edge-case assertions across LangGraph agent state transitions
+Commit for 2026-11-06 09:12:47: test(stress): verify null join key violation self-healing on fct_orders
