@@ -830,3 +830,4 @@ Commit for 2026-11-06 15:24:56: test(escalation): verify DAX memory ceiling esca
 Commit for 2026-11-06 17:26:57: test(stress): verify null join key violation self-healing on fct_orders
 Commit for 2026-11-06 17:46:47: test(stress): test upstream staging dependency rebuild on fct_supply_chain
 Commit for 2026-11-06 19:43:21: test(unit): verify Great Expectations JSON audit trail schema and non-NaN output
+Commit for 2026-11-06 20:17:31: test(stress): verify null join key violation self-healing on fct_orders
