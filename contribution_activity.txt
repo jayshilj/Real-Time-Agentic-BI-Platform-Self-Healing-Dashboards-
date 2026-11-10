@@ -834,3 +834,4 @@ Commit for 2026-11-06 20:17:31: test(stress): verify null join key violation sel
 Commit for 2026-11-06 21:58:44: test(stress): test upstream staging dependency rebuild on fct_supply_chain
 Commit for 2026-11-10 10:51:52: test(stress): verify null join key violation self-healing on fct_orders
 Commit for 2026-11-10 11:26:08: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
+Commit for 2026-11-10 11:27:27: test(escalation): verify Snowflake suspended warehouse triggers manual alert
