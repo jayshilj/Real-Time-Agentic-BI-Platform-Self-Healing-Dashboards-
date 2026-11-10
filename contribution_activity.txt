@@ -835,3 +835,4 @@ Commit for 2026-11-06 21:58:44: test(stress): test upstream staging dependency r
 Commit for 2026-11-10 10:51:52: test(stress): verify null join key violation self-healing on fct_orders
 Commit for 2026-11-10 11:26:08: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
 Commit for 2026-11-10 11:27:27: test(escalation): verify Snowflake suspended warehouse triggers manual alert
+Commit for 2026-11-10 15:03:23: test(unit): expand edge-case assertions across LangGraph agent state transitions
