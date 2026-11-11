@@ -837,3 +837,4 @@ Commit for 2026-11-10 11:26:08: test(escalation): verify dbt constraint failure 
 Commit for 2026-11-10 11:27:27: test(escalation): verify Snowflake suspended warehouse triggers manual alert
 Commit for 2026-11-10 15:03:23: test(unit): expand edge-case assertions across LangGraph agent state transitions
 Commit for 2026-11-10 19:16:37: test(stress): validate dataset refresh timeout recovery on fct_revenue
+Commit for 2026-11-10 19:38:19: test(escalation): verify DAX memory ceiling escalation via notify agent
