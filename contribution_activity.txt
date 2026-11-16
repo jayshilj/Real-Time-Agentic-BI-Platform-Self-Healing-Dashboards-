@@ -847,3 +847,4 @@ Commit for 2026-11-15 18:04:42: test(escalation): verify PBI gateway loss skips 
 Commit for 2026-11-15 19:53:14: test(stress): verify null join key violation self-healing on fct_orders
 Commit for 2026-11-15 19:55:26: test(escalation): verify PBI gateway loss skips dbt and escalates to human
 Commit for 2026-11-15 21:32:15: test(escalation): verify Snowflake suspended warehouse triggers manual alert
+Commit for 2026-11-15 21:36:19: test(stress): test upstream staging dependency rebuild on fct_supply_chain
