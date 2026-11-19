@@ -854,3 +854,4 @@ Commit for 2026-11-19 09:29:07: test(escalation): verify Snowflake suspended war
 Commit for 2026-11-19 12:59:31: test(stress): verify null join key violation self-healing on fct_orders
 Commit for 2026-11-19 13:20:11: test(unit): expand edge-case assertions across LangGraph agent state transitions
 Commit for 2026-11-19 14:07:53: test(stress): validate dataset refresh timeout recovery on fct_revenue
+Commit for 2026-11-19 17:58:36: test(unit): expand edge-case assertions across LangGraph agent state transitions
