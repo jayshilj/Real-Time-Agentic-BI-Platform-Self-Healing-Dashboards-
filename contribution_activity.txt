@@ -856,3 +856,4 @@ Commit for 2026-11-19 13:20:11: test(unit): expand edge-case assertions across L
 Commit for 2026-11-19 14:07:53: test(stress): validate dataset refresh timeout recovery on fct_revenue
 Commit for 2026-11-19 17:58:36: test(unit): expand edge-case assertions across LangGraph agent state transitions
 Commit for 2026-11-19 18:53:05: test(unit): verify Great Expectations JSON audit trail schema and non-NaN output
+Commit for 2026-11-19 19:26:13: test(escalation): verify PBI gateway loss skips dbt and escalates to human
