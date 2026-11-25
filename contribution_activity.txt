@@ -861,3 +861,4 @@ Commit for 2026-11-19 20:28:33: test(stress): validate silver staging schema dri
 Commit for 2026-11-19 21:23:44: test(stress): test upstream staging dependency rebuild on fct_supply_chain
 Commit for 2026-11-25 11:43:57: test(stress): verify null join key violation self-healing on fct_orders
 Commit for 2026-11-25 11:44:15: test(stress): test upstream staging dependency rebuild on fct_supply_chain
+Commit for 2026-11-25 12:03:12: test(escalation): verify Snowflake suspended warehouse triggers manual alert
