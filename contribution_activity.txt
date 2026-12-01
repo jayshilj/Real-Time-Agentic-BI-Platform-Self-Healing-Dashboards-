@@ -870,3 +870,4 @@ Commit for 2026-11-25 20:33:46: test(escalation): verify PBI gateway loss skips 
 Commit for 2026-11-25 20:55:31: test(stress): validate silver staging schema drift remediation and GX gate
 Commit for 2026-11-25 23:16:18: test(stress): validate silver staging schema drift remediation and GX gate
 Commit for 2026-11-25 23:19:55: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
+Commit for 2026-12-01 10:52:35: test(stress): check row-level security zero-row partition rebuild
