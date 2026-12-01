@@ -873,3 +873,4 @@ Commit for 2026-11-25 23:19:55: test(escalation): verify dbt constraint failure 
 Commit for 2026-12-01 10:52:35: test(stress): check row-level security zero-row partition rebuild
 Commit for 2026-12-01 11:26:33: test(escalation): verify PBI gateway loss skips dbt and escalates to human
 Commit for 2026-12-01 14:55:33: test(escalation): verify PBI gateway loss skips dbt and escalates to human
+Commit for 2026-12-01 16:31:18: test(escalation): verify DAX memory ceiling escalation via notify agent
