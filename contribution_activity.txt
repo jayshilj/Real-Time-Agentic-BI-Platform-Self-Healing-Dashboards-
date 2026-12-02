@@ -879,3 +879,4 @@ Commit for 2026-12-01 17:55:23: test(stress): validate dataset refresh timeout r
 Commit for 2026-12-01 18:16:33: test(stress): verify null join key violation self-healing on fct_orders
 Commit for 2026-12-01 19:46:10: test(stress): verify null join key violation self-healing on fct_orders
 Commit for 2026-12-01 19:48:04: test(stress): test upstream staging dependency rebuild on fct_supply_chain
+Commit for 2026-12-01 21:38:18: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
