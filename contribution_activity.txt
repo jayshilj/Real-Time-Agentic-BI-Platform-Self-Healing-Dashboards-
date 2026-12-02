@@ -883,3 +883,4 @@ Commit for 2026-12-01 21:38:18: test(escalation): verify dbt constraint failure 
 Commit for 2026-12-01 21:48:37: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
 Commit for 2026-12-01 21:55:20: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
 Commit for 2026-12-01 22:11:13: test(escalation): verify DAX memory ceiling escalation via notify agent
+Commit for 2026-12-01 22:35:43: test(stress): validate dataset refresh timeout recovery on fct_revenue
