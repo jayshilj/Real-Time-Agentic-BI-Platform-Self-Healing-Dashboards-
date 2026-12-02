@@ -876,3 +876,4 @@ Commit for 2026-12-01 14:55:33: test(escalation): verify PBI gateway loss skips 
 Commit for 2026-12-01 16:31:18: test(escalation): verify DAX memory ceiling escalation via notify agent
 Commit for 2026-12-01 17:32:35: test(escalation): verify dbt constraint failure escalates to PagerDuty with GX audit
 Commit for 2026-12-01 17:55:23: test(stress): validate dataset refresh timeout recovery on fct_revenue
+Commit for 2026-12-01 18:16:33: test(stress): verify null join key violation self-healing on fct_orders
