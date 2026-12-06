@@ -1,6 +1,7 @@
 # tools/expectations_tool.py
 import os
 import json
+import math
 import pandas as pd
 from datetime import datetime
 from typing import Dict, Any, List, Tuple
@@ -15,6 +16,17 @@ from great_expectations.expectations import (
 # Folder to store historical validation runs for governance auditing
 GX_RUNS_DIR = "./logs/great_expectations_runs"
 os.makedirs(GX_RUNS_DIR, exist_ok=True)
+
+
+def _sanitize_json_value(val: Any) -> Any:
+    """Recursively replace NaN/Inf floats with None for strict JSON compliance."""
+    if isinstance(val, float) and (math.isnan(val) or math.isinf(val)):
+        return None
+    if isinstance(val, dict):
+        return {k: _sanitize_json_value(v) for k, v in val.items()}
+    if isinstance(val, list):
+        return [_sanitize_json_value(v) for v in val]
+    return val
 
 
 def generate_mock_dataframe(model_name: str, has_failure: bool) -> pd.DataFrame:
@@ -179,9 +191,9 @@ def run_gx_validation(model_name: str, has_failure: bool = False) -> Dict[str, A
             validation_results_list.append({
                 "expectation_type": exp_type,
                 "success": bool(r.success),
-                "observed_value": observed,
+                "observed_value": _sanitize_json_value(observed),
                 "column": column,
-                "details": r.result if hasattr(r, "result") else {}
+                "details": _sanitize_json_value(r.result) if hasattr(r, "result") else {}
             })
 
     # Compile final execution record
