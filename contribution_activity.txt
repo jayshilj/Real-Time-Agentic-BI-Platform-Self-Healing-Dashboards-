@@ -887,3 +887,4 @@ Commit for 2026-12-01 22:35:43: test(stress): validate dataset refresh timeout r
 Commit for 2026-12-06 10:17:38: test(escalation): verify Snowflake suspended warehouse triggers manual alert
 Commit for 2026-12-06 11:31:52: test(stress): validate dataset refresh timeout recovery on fct_revenue
 Commit for 2026-12-06 11:37:49: test(unit): expand edge-case assertions across LangGraph agent state transitions
+Commit for 2026-12-06 14:37:49: test(escalation): verify PBI gateway loss skips dbt and escalates to human
