@@ -1,0 +1,161 @@
+{
+  "total_cases": 200,
+  "all_matched_expectation": true,
+  "http_200_count": 200,
+  "health_status_counts": {
+    "failed": 126,
+    "degraded": 74
+  },
+  "heal_status_counts": {
+    "healed": 179,
+    "skipped": 12,
+    "heal_failed": 9
+  },
+  "gx_validation_status_counts": {
+    "passed": 179,
+    "unvalidated": 12,
+    "failed": 9
+  },
+  "agent_fixed_count": 179,
+  "human_escalated_count": 21,
+  "escalation_breakdown": {
+    "infrastructure_skipped": 12,
+    "dbt_heal_failed_pagerduty": 9
+  },
+  "email_notifications_sent": 200,
+  "total_gx_assertions": 627,
+  "passed_gx_assertions": 600,
+  "failed_gx_assertions": 27,
+  "total_duration_seconds": 46.412,
+  "latency_ms": {
+    "min": 40.11,
+    "avg": 230.97,
+    "median": 229.2,
+    "p95": 328.8,
+    "max": 611.04
+  },
+  "by_dashboard": {
+    "dashboard_001": {
+      "total": 69,
+      "agent_fixed": 60,
+      "human_escalated": 9,
+      "failed": 43,
+      "degraded": 26
+    },
+    "dashboard_002": {
+      "total": 66,
+      "agent_fixed": 60,
+      "human_escalated": 6,
+      "failed": 42,
+      "degraded": 24
+    },
+    "dashboard_003": {
+      "total": 65,
+      "agent_fixed": 59,
+      "human_escalated": 6,
+      "failed": 41,
+      "degraded": 24
+    }
+  },
+  "by_category": {
+    "Null Join Key Violation": {
+      "total": 45,
+      "agent_fixed": 45,
+      "human_escalated": 0,
+      "gx_checks": 150,
+      "gx_passed": 150,
+      "gx_failed": 0,
+      "avg_ms": 247.9
+    },
+    "Dataset Refresh Timeout": {
+      "total": 40,
+      "agent_fixed": 40,
+      "human_escalated": 0,
+      "gx_checks": 134,
+      "gx_passed": 134,
+      "gx_failed": 0,
+      "avg_ms": 260.52
+    },
+    "Upstream Staging Dependency Failure": {
+      "total": 40,
+      "agent_fixed": 40,
+      "human_escalated": 0,
+      "gx_checks": 133,
+      "gx_passed": 133,
+      "gx_failed": 0,
+      "avg_ms": 229.34
+    },
+    "Row-Level Security Zero Rows": {
+      "total": 30,
+      "agent_fixed": 30,
+      "human_escalated": 0,
+      "gx_checks": 100,
+      "gx_passed": 100,
+      "gx_failed": 0,
+      "avg_ms": 231.82
+    },
+    "Schema / Type Drift in Silver Staging": {
+      "total": 24,
+      "agent_fixed": 24,
+      "human_escalated": 0,
+      "gx_checks": 80,
+      "gx_passed": 80,
+      "gx_failed": 0,
+      "avg_ms": 228.89
+    },
+    "Infra: Power BI Gateway Connection Lost": {
+      "total": 4,
+      "agent_fixed": 0,
+      "human_escalated": 4,
+      "gx_checks": 0,
+      "gx_passed": 0,
+      "gx_failed": 0,
+      "avg_ms": 55.82
+    },
+    "Infra: Snowflake Warehouse Suspended": {
+      "total": 4,
+      "agent_fixed": 0,
+      "human_escalated": 4,
+      "gx_checks": 0,
+      "gx_passed": 0,
+      "gx_failed": 0,
+      "avg_ms": 43.72
+    },
+    "Infra: DAX Memory Limit Exceeded": {
+      "total": 4,
+      "agent_fixed": 0,
+      "human_escalated": 4,
+      "gx_checks": 0,
+      "gx_passed": 0,
+      "gx_failed": 0,
+      "avg_ms": 45.9
+    },
+    "dbt Build Failed: Corrupt Primary Keys & Negative Totals": {
+      "total": 3,
+      "agent_fixed": 0,
+      "human_escalated": 3,
+      "gx_checks": 12,
+      "gx_passed": 3,
+      "gx_failed": 9,
+      "avg_ms": 368.24
+    },
+    "dbt Build Failed: Duplicate Transaction IDs & Negative Amounts": {
+      "total": 3,
+      "agent_fixed": 0,
+      "human_escalated": 3,
+      "gx_checks": 9,
+      "gx_passed": 0,
+      "gx_failed": 9,
+      "avg_ms": 197.39
+    },
+    "dbt Build Failed: Invalid Carrier & Negative Transit Days": {
+      "total": 3,
+      "agent_fixed": 0,
+      "human_escalated": 3,
+      "gx_checks": 9,
+      "gx_passed": 0,
+      "gx_failed": 9,
+      "avg_ms": 238.95
+    }
+  }
+}
